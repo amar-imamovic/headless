@@ -1,0 +1,21 @@
+# Nmap 7.99 scan initiated Mon Jun  8 17:22:58 2026 as: /usr/lib/nmap/nmap -sT -sV -sC -p- -O -oN nmap-tcp-scan.txt 10.129.18.87
+Nmap scan report for 10.129.18.87
+Host is up (0.092s latency).
+Not shown: 65533 closed tcp ports (conn-refused)
+PORT     STATE SERVICE VERSION
+22/tcp   open  ssh     OpenSSH 9.2p1 Debian 2+deb12u2 (protocol 2.0)
+| ssh-hostkey: 
+|   256 90:02:94:28:3d:ab:22:74:df:0e:a3:b2:0f:2b:c6:17 (ECDSA)
+|_  256 2e:b9:08:24:02:1b:60:94:60:b3:84:a9:9e:1a:60:ca (ED25519)
+5000/tcp open  http    Werkzeug httpd 2.2.2 (Python 3.11.2)
+|_http-title: Under Construction
+|_http-server-header: Werkzeug/2.2.2 Python/3.11.2
+Device type: general purpose
+Running: Linux 5.X
+OS CPE: cpe:/o:linux:linux_kernel:5
+OS details: Linux 5.0 - 5.14
+Network Distance: 2 hops
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Mon Jun  8 17:23:52 2026 -- 1 IP address (1 host up) scanned in 53.86 seconds
